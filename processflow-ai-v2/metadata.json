@@ -1,0 +1,8 @@
+{
+  "name": "ProcessFlow AI V2",
+  "description": "An AI-powered process mining and documentation suite using Gemini models to generate BPMN booklets and APQC mappings.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
